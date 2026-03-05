@@ -1,0 +1,4 @@
+The customer places an order.
+The order contains multiple products.
+Admin manages the products.
+User logs into the system.
